@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tara AI</string>
+    <string name="accessibility_service_label">Tara AI Screen Assistant</string>
+    <string name="accessibility_service_description">Allows Tara AI to read visible screen text (never passwords) and perform user-requested taps, scrolls, typing, and navigation.</string>
+</resources>
